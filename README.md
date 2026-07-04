@@ -49,18 +49,6 @@ di dalam tag `<manifest>` (sebelum `<application>`):
     android:maxSdkVersion="32" />
 ```
 
-## Mengganti Nama Aplikasi yang Tampil di HP (App Label)
-
-Nama package (`myqr`) berbeda dengan nama yang tampil di home screen HP.
-Agar ikon aplikasi menampilkan **"MyQR"**, ubah juga:
-
-**Android** — `android/app/src/main/AndroidManifest.xml`:
-```xml
-<application
-    android:label="MyQR"
-    ...>
-```
-
 ## Fitur
 
 ### Halaman Utama (`home_page.dart`)
